@@ -1,0 +1,13 @@
+{
+  "package": "WSA Windows Subsystem for Android",
+  "version": "v3.1.1",
+  "buildId": "bffb514f",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
