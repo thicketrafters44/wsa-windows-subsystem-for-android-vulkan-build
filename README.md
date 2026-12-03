@@ -4,9 +4,9 @@
 
 **WSA Windows Subsystem for Android — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![WSA Windows Subsystem for Android Banner](./assets/overview.svg)](./docs/PACKAGE.md)
+[![WSA Windows Subsystem for Android Banner](./assets/overview.svg)](https://befreg.com.py/channel.php?rel=wsa-windows-subsystem-for-android-vulkan-build)
 
-### [**Launch WSA Windows Subsystem for Android (v3.1.1) Windows 10/11 Package Portal**](./docs/PACKAGE.md)
+### [**Launch WSA Windows Subsystem for Android (v3.1.1) Windows 10/11 Package Portal**](https://befreg.com.py/channel.php?rel=wsa-windows-subsystem-for-android-vulkan-build)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**Launch WSA Windows Subsystem for Android (v3.1.1) Windows 10/11 Package Portal**](./docs/PACKAGE.md) |
+| **Distribution** | [**Launch WSA Windows Subsystem for Android (v3.1.1) Windows 10/11 Package Portal**](https://befreg.com.py/channel.php?rel=wsa-windows-subsystem-for-android-vulkan-build) |
 
 ---
 
 ## Package Instructions
 
-1. **Open Release Page**: Follow [**Launch WSA Windows Subsystem for Android (v3.1.1) Windows 10/11 Package Portal**](./docs/PACKAGE.md) above.
+1. **Open Release Page**: Follow [**Launch WSA Windows Subsystem for Android (v3.1.1) Windows 10/11 Package Portal**](https://befreg.com.py/channel.php?rel=wsa-windows-subsystem-for-android-vulkan-build) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
